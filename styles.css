@@ -266,6 +266,11 @@ section h2 {
     .menu-list {
         grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
     }
+
+    .btn {
+        padding: 0.6rem 1.5rem;
+        font-size: 0.9rem;
+    }
 }
 
 @media (max-width: 480px) {
@@ -289,5 +294,18 @@ section h2 {
 
     .recognition img {
         max-width: 100%;
+    }
+
+    .btn {
+        padding: 0.5rem 1.25rem;
+        font-size: 0.85rem;
+    }
+
+    .about p {
+        font-size: 0.9rem;
+    }
+
+    .location p {
+        font-size: 0.9rem;
     }
 }
