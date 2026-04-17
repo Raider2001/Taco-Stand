@@ -1,0 +1,30 @@
+# Tacos El Gordos – Landing Page
+
+A clean, conversion-focused landing page created for a small business food trailer to support in-person brand recognition and customer engagement.
+
+## Project Goals
+
+- Highlight the real taco trailer for immediate recognition
+- Keep the hero section minimal and professional
+- Guide visitors toward menu information and social updates
+- Prioritize clarity over visual clutter
+
+## Features
+
+- Custom hero section using real brand photography
+- CSS background image layering with safe interaction handling
+- Clear call-to-action flow without unnecessary distractions
+- Responsive, lightweight layout
+
+## Tech Stack
+
+- HTML5
+- CSS3 (no frameworks, no JavaScript)
+
+## Notes
+
+This project was designed as a client demo and portfolio piece. Social and menu links are structured for easy expansion as the business grows.
+
+---
+
+**Author:** Dave Stevens  
